@@ -12,10 +12,12 @@ AOSP版请点击[这里](#已废弃的镜像)
 ## 支持功能
 - `GPU` (Mali-G610) 硬件加速 (软件渲染不可用)
 - 预装`Gapps`  
-- 预装`Magisk Kitsune版`
+- 预装`Magisk` (自定义 [daemon](https://github.com/CNflysky/Magisk))
 - 去除`surfaceflinger`限制，可在App中输入密码（不会因安全限制而黑屏）  
 - `虚假 WiFi` （使App认为WiFi已连接）
 - `scrcpy物理键鼠模拟`支持
+- `ADB TLS`支持
+- `IPv6`支持
 
 ## 测试设备
 

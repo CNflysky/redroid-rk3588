@@ -13,10 +13,12 @@ AOSP builds [here](#deprecated-builds)
 ## Supported Features 
 - `GPU` (Mali-G610) accelerated (SW render not available)
 - `Gapps`
-- `Magisk (Kitsune fork)`
+- `Magisk` (custom [daemon](https://github.com/CNflysky/Magisk))
 - `surfaceflinger` patched for disabling `FLAG_SECURE`
 - `Fake WiFi` (let apps believe WiFi is connected)
 - `scrcpy physical keyboard/mouse emulation` support
+- `ADB TLS` support
+- `IPv6` support
 
 ## Tested Devices
 
