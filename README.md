@@ -15,7 +15,7 @@ AOSP builds [here](#deprecated-builds)
 - `Gapps`
 - `Magisk` (custom [daemon](https://github.com/CNflysky/Magisk))
 - `surfaceflinger` patched for disabling `FLAG_SECURE`
-- `Fake WiFi` (let apps believe WiFi is connected)
+- `Fake WiFi`
 - `scrcpy physical keyboard/mouse emulation` support
 - `ADB TLS` support
 - `IPv6` support
@@ -90,28 +90,8 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 [Google Play Certification](https://github.com/CNflysky/redroid-rk3588/wiki/en:-Google-Play-Certification)  
 [Enable ADB authentication](https://github.com/CNflysky/redroid-rk3588/wiki/en:-Enable-ADB-authentication)  
 [App compatibility list](https://github.com/CNflysky/redroid-rk3588/discussions/8)  
-[About Fake WiFi](https://github.com/CNflysky/redroid-rk3588/wiki/en:-About-FakeWiFi)  
 [Switch device type](https://github.com/CNflysky/redroid-rk3588/wiki/en:-Switch-device-type)  
 [scrcpy physical keyboard/mouse emulation](https://github.com/CNflysky/redroid-rk3588/wiki/en:-scrcpy-physical-keyboard-mouse-emulation)
-
-## Quirk
-On OrangePi 5 Plus the `adc-keys` keep reporting the `VOLUME_DOWN` event makes magisk boot into safe mode.  
-Apply this overlay to disable `adc-keys`:  
-```dts
-/dts-v1/;
-/plugin/;
-
-/ {
-    compatible = "rockchip,rk3588-orangepi-5-plus";
-
-    fragment@0 {
-        target-path = "/adc-keys";
-        __overlay__ {
-            status = "disabled";
-        };
-    };
-};
-```
 
 ## Deprecated builds
 ### AOSP (userdebug build)

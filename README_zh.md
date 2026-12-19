@@ -14,7 +14,7 @@ AOSP版请点击[这里](#已废弃的镜像)
 - 预装`Gapps`  
 - 预装`Magisk` (自定义 [daemon](https://github.com/CNflysky/Magisk))
 - 去除`surfaceflinger`限制，可在App中输入密码（不会因安全限制而黑屏）  
-- `虚假 WiFi` （使App认为WiFi已连接）
+- `虚假 WiFi`
 - `scrcpy物理键鼠模拟`支持
 - `ADB TLS`支持
 - `IPv6`支持
@@ -84,30 +84,10 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 
 （0代表禁用，1代表启用，留空则应用默认值）
 
-## 提示
-香橙派 5 Plus上的 `adc-keys` 会持续上报 `VOLUME_DOWN` 事件，导致 magisk 以安全模式启动。  
-关闭`adc-keys`:
-```dts
-/dts-v1/;
-/plugin/;
-
-/ {
-    compatible = "rockchip,rk3588-orangepi-5-plus";
-
-    fragment@0 {
-        target-path = "/adc-keys";
-        __overlay__ {
-            status = "disabled";
-        };
-    };
-};
-```
-
 ## 文档
 [Google Play保护机制认证](https://github.com/CNflysky/redroid-rk3588/wiki/zh:-Google-Play%E4%BF%9D%E6%8A%A4%E6%9C%BA%E5%88%B6%E8%AE%A4%E8%AF%81)  
 [启用ADB授权](https://github.com/CNflysky/redroid-rk3588/wiki/zh:-%E5%90%AF%E7%94%A8ADB%E6%8E%88%E6%9D%83)  
 [App兼容列表](https://github.com/CNflysky/redroid-rk3588/discussions/8)  
-[关于虚假WiFi](https://github.com/CNflysky/redroid-rk3588/wiki/zh:-%E5%85%B3%E4%BA%8E%E8%99%9A%E5%81%87WiFi)  
 [更改设备类型](https://github.com/CNflysky/redroid-rk3588/wiki/zh:-%E6%9B%B4%E6%94%B9%E8%AE%BE%E5%A4%87%E7%B1%BB%E5%9E%8B)  
 [scrcpy物理键鼠模拟](https://github.com/CNflysky/redroid-rk3588/wiki/zh:-scrcpy%E7%89%A9%E7%90%86%E9%94%AE%E9%BC%A0%E6%A8%A1%E6%8B%9F)
 
