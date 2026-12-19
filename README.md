@@ -94,6 +94,25 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 [Switch device type](https://github.com/CNflysky/redroid-rk3588/wiki/en:-Switch-device-type)  
 [scrcpy physical keyboard/mouse emulation](https://github.com/CNflysky/redroid-rk3588/wiki/en:-scrcpy-physical-keyboard-mouse-emulation)
 
+## Quirk
+On OrangePi 5 Plus the `adc-keys` keep reporting the `VOLUME_DOWN` event makes magisk boot into safe mode.  
+Apply this overlay to disable `adc-keys`:  
+```dts
+/dts-v1/;
+/plugin/;
+
+/ {
+    compatible = "rockchip,rk3588-orangepi-5-plus";
+
+    fragment@0 {
+        target-path = "/adc-keys";
+        __overlay__ {
+            status = "disabled";
+        };
+    };
+};
+```
+
 ## Deprecated builds
 ### AOSP (userdebug build)
 **Note: AOSP builds are no longer maintained. Special DMA-BUF device is required to run these images.**
