@@ -7,7 +7,8 @@ _Redroid images for Rockchip RK3588 series SoC_
 ## Supported Versions
 
 ### LineageOS (user build)
-- `LineageOS 20 (lineage-20)`
+- `LineageOS 20 (lineage-20), Android 13`
+- `LineageOS 24 (lineage-24), Android 17`
 
 AOSP builds [here](#deprecated-builds)
 ## Supported Features 
@@ -19,6 +20,7 @@ AOSP builds [here](#deprecated-builds)
 - `scrcpy physical keyboard/mouse emulation` support
 - `ADB TLS` support
 - `IPv6` support
+- Virtual battery (LOS 24 only)
 
 ## Tested Devices
 
@@ -65,7 +67,7 @@ docker-compose up -d
 ### Manual: 
 
 ```bash
-docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --name redroid --privileged cnflysky/redroid-rk3588:lineage-20 androidboot.redroid_height=1920 androidboot.redroid_width=1080
+docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --name redroid --privileged cnflysky/redroid-rk3588:lineage-24 androidboot.redroid_height=1920 androidboot.redroid_width=1080
 ```
 
 ## Arguments
@@ -79,10 +81,11 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 | `androidboot.redroid_fake_wifi_bssid` | set fake WiFi bssid | 66:55:44:33:22:11 |
 | `androidboot.redroid_fake_wifi_mac` | set fake WiFi mac address | 11:22:33:44:55:66 |
 | `androidboot.redroid_fake_wifi_speed` | set fake WiFi speed(Mbps) | 866 |
-| `androidboot.redroid_adbd_bind_eth0` | bind adb socket to eth0 | 1 |
 | `ro.adb.secure` | enable ADB authentication | 1 |
 | `androidboot.redroid_create_secure_display` | create secure display by default | 1 |
 | `androidboot.redroid_enable_input_subsys` | enable input subsystem | 0 |
+| `androidboot.redroid_power` | Set power status (LOS24 only) | 1 |
+| `androidboot.redroid_battery_level` | Set battery level (LOS24 only) | 100 |
 
 (0 = disable, 1 = enable)
 

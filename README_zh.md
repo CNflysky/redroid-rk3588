@@ -5,7 +5,8 @@ _适用于瑞芯微RK3588系列SoC的redroid镜像。_
 ## 支持安卓版本
 
 ### LineageOS 版 (用户构建/user)
-- `LineageOS 20 (lineage-20)`
+- `LineageOS 20 (lineage-20), Android 13`
+- `LineageOS 24 (lineage-24), Android 17`
 
 AOSP版请点击[这里](#已废弃的镜像)
 
@@ -18,6 +19,7 @@ AOSP版请点击[这里](#已废弃的镜像)
 - `scrcpy物理键鼠模拟`支持
 - `ADB TLS`支持
 - `IPv6`支持
+- 虚拟电池 (仅LOS 24)
 
 ## 测试设备
 
@@ -60,7 +62,7 @@ docker-compose up -d
 
 ### 手动运行：
 ```bash
-docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --name redroid --privileged cnflysky/redroid-rk3588:lineage-20 androidboot.redroid_height=1920 androidboot.redroid_width=1080
+docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --name redroid --privileged cnflysky/redroid-rk3588:lineage-24 androidboot.redroid_height=1920 androidboot.redroid_width=1080
 ```
 
 其中，`-v` 参数值 `~/redroid-data:/data` 中冒号前的部分`~/redroid-data` 代表你要在宿主机的哪个位置存放安卓容器内的`用户数据`(也就是`/data`目录)，可以根据自己的需求更改。
@@ -76,10 +78,11 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 | `androidboot.redroid_fake_wifi_bssid` | 设置虚假 WiFi BSSID | 66:55:44:33:22:11 |
 | `androidboot.redroid_fake_wifi_mac` | 设置虚假 WiFi MAC 地址 | 11:22:33:44:55:66 |
 | `androidboot.redroid_fake_wifi_speed` | 设置虚假 WiFi 速度(Mbps) | 866 |
-| `androidboot.redroid_adbd_bind_eth0` | 是否绑定ADB Socket到eth0上 | 1 |
 | `ro.adb.secure` | 是否启用ADB调试授权认证 | 1 |
 | `androidboot.redroid_create_secure_display` | 是否创建安全显示器 | 1 |
 | `androidboot.redroid_enable_input_subsys` | 是否启用input子系统 | 0 |
+| `androidboot.redroid_power` | 设置充电状态 | 1 |
+| `androidboot.redroid_battery_level` | 设置电池电量 | 100 |
 
 
 （0代表禁用，1代表启用，留空则应用默认值）

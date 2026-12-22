@@ -1,6 +1,6 @@
 services:
   redroid:
-    image: cnflysky/redroid-rk3588:lineage-20
+    image: cnflysky/redroid-rk3588:lineage-24
     container_name: redroid
     restart: unless-stopped
     privileged: true
