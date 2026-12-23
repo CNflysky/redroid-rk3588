@@ -43,7 +43,7 @@ You can run `envcheck.sh` script to check them.
 
 ## Deploy
 > [!CAUTION]
-> **BACK UP YOUR PERCIOUS DATA BEFORE CHANGING ANDROID VERSION!!!**
+> **BACK UP YOUR PRECIOUS DATA BEFORE CHANGING ANDROID VERSION!!!**
 ### Using docker compose: 
 
 #### Clone this repo: 
