@@ -81,8 +81,9 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 | `ro.adb.secure` | 是否启用ADB调试授权认证 | 1 |
 | `androidboot.redroid_create_secure_display` | 是否创建安全显示器 | 1 |
 | `androidboot.redroid_enable_input_subsys` | 是否启用input子系统 | 0 |
-| `androidboot.redroid_power` | 设置充电状态 | 1 |
-| `androidboot.redroid_battery_level` | 设置电池电量 | 100 |
+| `androidboot.redroid_power` | 设置充电状态(仅 LOS 24) | 1 |
+| `androidboot.redroid_battery_level` | 设置电池电量 (仅 LOS 24) | 100 |
+| `androidboot.redroid_gles` | 使用GLES渲染后端 (仅 LOS 24) | 0 |
 
 
 （0代表禁用，1代表启用，留空则应用默认值）
