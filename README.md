@@ -42,6 +42,8 @@ AOSP builds [here](#deprecated-builds)
 You can run `envcheck.sh` script to check them.
 
 ## Deploy
+> [!CAUTION]
+> **BACK UP YOUR PERCIOUS DATA BEFORE CHANGING ANDROID VERSION!!!**
 ### Using docker compose: 
 
 #### Clone this repo: 
