@@ -88,7 +88,7 @@ docker run -d -p 5555:5555 -v ~/redroid-data:/data --restart unless-stopped --na
 | `androidboot.redroid_enable_input_subsys` | enable input subsystem | 0 |
 | `androidboot.redroid_power` | Set power status (LOS24 only) | 1 |
 | `androidboot.redroid_battery_level` | Set battery level (LOS24 only) | 100 |
-| `androidboot.redroid_gles` | Use GLES backend (仅 LOS 24) | 0 |
+| `androidboot.redroid_gles` | Use GLES backend (LOS 24 only) | 0 |
 
 (0 = disable, 1 = enable)
 
