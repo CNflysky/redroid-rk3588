@@ -1,5 +1,7 @@
 # redroid-rk3588
 _Redroid images for Rockchip RK3588 series SoC_  
+[zh_CN(简体中文)](./README_zh.md)  
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/43c235f7-b3e5-42e9-a0d5-d81f528fc490" width="45%" alt="LineageOS 24">
   &nbsp;
@@ -9,7 +11,6 @@ _Redroid images for Rockchip RK3588 series SoC_
   &nbsp;&nbsp; | &nbsp;&nbsp;
   <em>LineageOS 20</em>
 </p>
-[zh_CN(简体中文)](./README_zh.md)  
 
 ## Supported Versions
 
