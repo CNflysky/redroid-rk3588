@@ -9,7 +9,8 @@ _适用于瑞芯微RK3588系列SoC的redroid镜像。_
   &nbsp;&nbsp; | &nbsp;&nbsp;
   <em>LineageOS 20</em>
 </p>
-## 支持安卓版本
+
+## 支持版本
 
 ### LineageOS 版 (用户构建/user)
 - `LineageOS 20 (lineage-20), Android 13`
