@@ -1,7 +1,14 @@
 # redroid-rk3588
 _适用于瑞芯微RK3588系列SoC的redroid镜像。_  
-![Screenshot](https://github.com/user-attachments/assets/4c187043-4873-4eea-acc5-54f34ebce8d7)
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fcbe700d-2210-4164-b451-0127c8c7e10c" width="45%" alt="LineageOS 24">
+  &nbsp;
+  <img src="https://github.com/user-attachments/assets/15f694fc-8111-4069-bb99-35532bc8df7e" width="45%" alt="LineageOS 20">
+  <br>
+  <em>LineageOS 24</em>
+  &nbsp;&nbsp; | &nbsp;&nbsp;
+  <em>LineageOS 20</em>
+</p>
 ## 支持安卓版本
 
 ### LineageOS 版 (用户构建/user)
